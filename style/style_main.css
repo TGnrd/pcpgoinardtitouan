@@ -297,7 +297,7 @@ hr {
     color: #1a1a1a;
 }
 
-#btnCompetencesAp {
+.btnCompetencesAp {
     display: inline-block;
     padding: 4px 12px;
     background: #333;
@@ -310,12 +310,12 @@ hr {
     margin-bottom: 0.75rem;
 }
 
-#btnCompetencesAp a {
+.btnCompetencesAp a {
     color: white;
     text-decoration: none;
 }
 
-#btnCompetencesAp:hover {
+.btnCompetencesAp:hover {
     background: #111;
 }
 
@@ -684,4 +684,78 @@ footer {
     .veille-grid {
         grid-template-columns: 1fr;
     }
+}
+
+/* Accueil : carte vers la page BTS */
+.parcours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+}
+
+.parcours-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    background: #ffffff;
+    border: 1px solid #d0d0d0;
+    border-radius: 12px;
+    color: #1a1a1a;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.parcours-card:hover,
+.parcours-card:focus-visible {
+    transform: scale(1.01);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+
+.parcours-label {
+    font-size: 10px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.parcours-card h3 {
+    font-size: 20px;
+}
+
+.parcours-card p {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.55;
+}
+
+.parcours-cta {
+    margin-top: 0.5rem;
+    align-self: flex-start;
+    padding: 4px 12px;
+    background: #333;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.parcours-card:hover .parcours-cta {
+    background: #111;
+}
+
+/* Page BTS : en-tête */
+.page-header {
+    padding: 5rem 1.5rem 2rem;
+    background: #ffffff;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.page-header h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 0.75rem;
+}
+
+.page-header .info {
+    max-width: 700px;
 }
